@@ -1,6 +1,6 @@
-# Salar's Neovim Config
+# My(Paulo) Neovim Config
 
-A focused Neovim setup for day-to-day coding, with fast navigation, LSP-backed editing, debugging, file browsing, and a theme workflow that is easy to switch without touching config files.
+Forked from SalarAlo, this is a focused Neovim setup for day-to-day coding, with fast navigation, LSP-backed editing, debugging, file browsing, and a theme workflow that is easy to switch without touching config files.
 
 ## Showcase
 
