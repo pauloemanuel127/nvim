@@ -33,6 +33,7 @@ return {
 			"pyright",
 			"clangd",
 			"rust_analyzer",
+			"texlab",
 		}
 
 		mason_lspconfig.setup({

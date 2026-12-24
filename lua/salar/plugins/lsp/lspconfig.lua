@@ -249,7 +249,7 @@ return {
 			vim.lsp.enable("lua_ls")
 
 			-- auto-format on save
-			vim.api.nvim_create_autocmd("BufWritePre", {
+			--[[ vim.api.nvim_create_autocmd("BufWritePre", {
 				callback = function(ev)
 					local ft = vim.bo[ev.buf].filetype
 					local cpp_like = vim.tbl_contains({ "c", "cpp", "objc", "objcpp" }, ft)
@@ -272,7 +272,7 @@ return {
 						end,
 					})
 				end,
-			})
+			}) --]]
 		-- ============================
 		-- Rust
 		-- ============================
@@ -339,7 +339,15 @@ return {
 
 			vim.lsp.enable("gdshader_lsp")
 		end
+
+		-- ============================
+		-- LaTeX
+		-- ============================
+		vim.lsp.config("texlab", {
+			capabilities = capabilities,
+		})
+
+		vim.lsp.enable("texlab")
+
 	end,
-
-
 }
