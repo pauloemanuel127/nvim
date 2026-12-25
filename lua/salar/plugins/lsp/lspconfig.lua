@@ -300,14 +300,14 @@ return {
 		-- ============================
 		-- Typst
 		-- ============================
-		vim.lsp.config("tinymist", {
+		--[[ vim.lsp.config("tinymist", {
 			cmd = { "tinymist" },
 			filetypes = { "typst" },
 			root_markers = { ".git" },
 			capabilities = capabilities,
 		})
 
-		vim.lsp.enable("tinymist")
+		vim.lsp.enable("tinymist") --]]
 
 		-- ============================
 		-- Haskell
